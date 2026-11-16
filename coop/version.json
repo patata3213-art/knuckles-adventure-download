@@ -1,0 +1,5 @@
+{
+  "version": "0.7.0",
+  "runtime": 1,
+  "notes": "0.7.0: Hub 3D Station Square con modelli originali Sonic Adventure; 6 sezioni della citta' con texture Dreamcast; collisioni trimesh; mare e sfondo; NPC con dialoghi; filtro Dreamcast (F3); portali per i livelli; co-op fino a 4 giocatori nella hub."
+}
